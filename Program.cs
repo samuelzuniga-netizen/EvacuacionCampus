@@ -9,7 +9,7 @@ namespace EvacuacionCampus;
 // Lee datos locales (mock JSON); no hace consultas HTTP.
 internal static class Program
 {
-    // ---------- Mundo y pantalla ----------
+    //  Mundo y pantalla 
     private const int AnchoVentana = 1340, AltoVentana = 800;
     private const float PxPorUnidad = 34;
     private const float AnchoMundo = 26, AltoMundo = 16;
@@ -75,7 +75,7 @@ internal static class Program
         OrigenPantalla.Y - PxPorUnidad * p.Y
     );
 
-    // ---------- Datos ----------
+    // Datos
 
     private static void CargarCaso(string nuevoCaso)
     {
@@ -110,7 +110,7 @@ internal static class Program
         hayTexturaEscombro = texturaEscombro.Id != 0;
     }
 
-    // ---------- Escenario ----------
+    //  Escenario 
 
     // Pasto y caminos de concreto (solo visuales: en una emergencia se cruza el pasto).
     private static void DibujarCampus()
@@ -194,7 +194,7 @@ internal static class Program
             AltoMundo * PxPorUnidad), 3, Color.Black);
     }
 
-    // ---------- Rutas y personas ----------
+    // Rutas y personas 
 
     // Cada ruta: tramos de Bézier dibujados con Muestras segmentos rectos.
     private static void DibujarRutas()
@@ -234,7 +234,7 @@ internal static class Program
         }
     }
 
-    // ---------- Interfaz ----------
+    // Interfaz 
 
     private static void DibujarEncabezado()
     {
