@@ -1,0 +1,170 @@
+{
+  "escenario": "movilidad",
+  "personas": [
+    {
+      "id": "P1",
+      "x": 9.3,
+      "y": 3.5
+    },
+    {
+      "id": "P2",
+      "x": 10.3,
+      "y": 2.7
+    },
+    {
+      "id": "P3",
+      "x": 9.3,
+      "y": 2.2
+    },
+    {
+      "id": "P4",
+      "x": 12.1,
+      "y": 4.0
+    },
+    {
+      "id": "P5",
+      "x": 12.4,
+      "y": 2.6
+    },
+    {
+      "id": "P6",
+      "x": 12.0,
+      "y": 5.3
+    },
+    {
+      "id": "P7",
+      "x": 13.2,
+      "y": 4.8
+    },
+    {
+      "id": "P8",
+      "x": 14.9,
+      "y": 4.5
+    },
+    {
+      "id": "P9",
+      "x": 15.9,
+      "y": 3.8
+    },
+    {
+      "id": "P10",
+      "x": 14.9,
+      "y": 2.5
+    },
+    {
+      "id": "P11",
+      "x": 10.5,
+      "y": 5.0
+    },
+    {
+      "id": "P12",
+      "x": 16.5,
+      "y": 2.2
+    }
+  ],
+  "salidas": [
+    {
+      "id": "S1",
+      "nombre": "Izquierda",
+      "x": 2,
+      "y": 6.5,
+      "capacidad": 6
+    },
+    {
+      "id": "S2",
+      "nombre": "Centro",
+      "x": 12.5,
+      "y": 11.5,
+      "capacidad": 5
+    },
+    {
+      "id": "S3",
+      "nombre": "Derecha",
+      "x": 23.5,
+      "y": 7,
+      "capacidad": 6
+    }
+  ],
+  "obstaculos": [
+    {
+      "id": "O1",
+      "nombre": "Biblioteca",
+      "x": 8,
+      "y": 1.5,
+      "ancho": 9.5,
+      "alto": 4.5,
+      "puertas": [
+        {
+          "id": "PN",
+          "nombre": "Norte",
+          "x": 12.75,
+          "y": 6,
+          "bloqueada": false
+        },
+        {
+          "id": "PO",
+          "nombre": "Oeste",
+          "x": 8,
+          "y": 3.75,
+          "bloqueada": false
+        },
+        {
+          "id": "PE",
+          "nombre": "Este",
+          "x": 17.5,
+          "y": 3.75,
+          "bloqueada": false
+        }
+      ]
+    }
+  ],
+  "caminos": [
+    {
+      "x": 4,
+      "y": 13.5,
+      "ancho": 17,
+      "alto": 1
+    },
+    {
+      "x": 4,
+      "y": 3.25,
+      "ancho": 1,
+      "alto": 11.25
+    },
+    {
+      "x": 20,
+      "y": 3.25,
+      "ancho": 1,
+      "alto": 11.25
+    },
+    {
+      "x": 4,
+      "y": 8.75,
+      "ancho": 17,
+      "alto": 1
+    },
+    {
+      "x": 12.25,
+      "y": 6,
+      "ancho": 1,
+      "alto": 3.75
+    },
+    {
+      "x": 4,
+      "y": 3.25,
+      "ancho": 4,
+      "alto": 1
+    },
+    {
+      "x": 17.5,
+      "y": 3.25,
+      "ancho": 3.5,
+      "alto": 1
+    }
+  ],
+  "rutas": [],
+  "restricciones": {
+    "evitar_colisiones": true,
+    "evitar_capacidad_salida": true
+  }
+}
